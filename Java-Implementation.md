@@ -1,11 +1,3 @@
-![](media/animation.gif)
-
-# BubbleTabBar
-
-BubbleTabBar is bottom navigation bar with customizable bubble like tabs 
-
-![](media/media.gif)
-
 ## Usage
  
 ```xml
