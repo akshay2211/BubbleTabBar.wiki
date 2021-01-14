@@ -40,12 +40,12 @@ inflate menu list
         android:id="@+id/log"
         android:icon="@drawable/ic_clock"
         android:title="Logger"
-        android:iconTint="@color/logger"/>
+        android:color="@color/logger"/>
 </menu>
             
 ```
 
-add onclick listener 
+add onClick listener 
 
 ```java
    bubbleTabBar.addBubbLeListener(object : OnBubbleClickListener{
@@ -53,12 +53,4 @@ add onclick listener
                    
                }
            })
-```
-
-setup viewpager to BubbleTabBar
-
-```java
-
-   bubbleTabBar.setupBubbleTabBar(viewpager)
-   
 ```
